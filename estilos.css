@@ -211,3 +211,87 @@ h1 {
     opacity: 1;
     transform: scale(1);
 }
+/* DISEÑO RESPONSIVO */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.contenedor {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.arbol {
+    transform: scale(1);
+    transform-origin: top center;
+}
+
+.regalos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#mensajeRegalo {
+    width: 100%;
+    max-width: 450px;
+}
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .mensaje {
+        font-size: 14px;
+        max-width: 300px;
+    }
+
+    .arbol {
+        transform: scale(0.78);
+        margin-bottom: -65px;
+    }
+
+    .regalo {
+        font-size: 38px;
+    }
+
+    #mensajeRegalo {
+        font-size: 15px;
+    }
+
+    #botonMusica {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+
+    .pie {
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+
+    .arbol {
+        transform: scale(0.68);
+        margin-bottom: -90px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .regalo {
+        font-size: 32px;
+    }
+}
